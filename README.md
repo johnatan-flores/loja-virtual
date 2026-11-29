@@ -235,7 +235,7 @@ aleatória, que fica no arquivo `.env` (fora do Git).
 
 - GitHub: [@johnatantech](https://github.com/johnatantech)
 - Portfólio: [johnatantech.github.io](https://johnatantech.github.io)
-- LinkedIn: [seu-perfil](https://www.linkedin.com/in/SEU-PERFIL)
+- LinkedIn: [seu-perfil](https://www.linkedin.com/in/johnatan-flores-67595a221/)
 
 Projeto desenvolvido para portfólio. Sugestões e feedbacks são bem-vindos via
 [issues](https://github.com/johnatantech/loja-virtual/issues).
