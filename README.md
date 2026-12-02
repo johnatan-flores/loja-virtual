@@ -1,6 +1,6 @@
 # 🛒 Loja Virtual: e-commerce full stack com .NET 10 e Angular
 
-[![CI](https://github.com/johnatantech/loja-virtual/actions/workflows/ci.yml/badge.svg)](https://github.com/johnatantech/loja-virtual/actions/workflows/ci.yml)
+[![CI](https://github.com/johnatan-flores/loja-virtual/actions/workflows/ci.yml/badge.svg)](https://github.com/johnatan-flores/loja-virtual/actions/workflows/ci.yml)
 
 🔗 **Demo:** [loja-virtual-5nz4.onrender.com](https://loja-virtual-5nz4.onrender.com)
 (planos gratuitos: o primeiro acesso depois de um tempo parado pode levar até 1 minuto)
@@ -233,9 +233,9 @@ aleatória, que fica no arquivo `.env` (fora do Git).
 ## Autor
 **Johnatan Flores**
 
-- GitHub: [@johnatantech](https://github.com/johnatantech)
-- Portfólio: [johnatantech.github.io](https://johnatantech.github.io)
+- GitHub: [@johnatan-flores](https://github.com/johnatan-flores)
+- Portfólio: [johnatan-flores.github.io](https://johnatan-flores.github.io)
 - LinkedIn: [seu-perfil](https://www.linkedin.com/in/johnatan-flores-67595a221/)
 
 Projeto desenvolvido para portfólio. Sugestões e feedbacks são bem-vindos via
-[issues](https://github.com/johnatantech/loja-virtual/issues).
+[issues](https://github.com/johnatan-flores/loja-virtual/issues).
